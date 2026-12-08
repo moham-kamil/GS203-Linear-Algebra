@@ -115,6 +115,6 @@ were rendered and visually checked separately.
 
 ## Fonts and media
 
-The public build defaults to DejaVu Sans. Some previews use the original lecture typography. To use the original Thmanyah fonts in your own
+The public build defaults to DejaVu Sans. The gallery uses the original Thmanyah typography. To use the original Thmanyah fonts in your own
 build, [supply the font files locally](docs/build.md#fonts). The first lecture
 uses a bundled generated image for its pixel-matrix demonstration.
