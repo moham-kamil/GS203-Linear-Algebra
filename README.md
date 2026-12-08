@@ -1,23 +1,44 @@
 # GS203 Linear Algebra
 
-**13 animated university lectures, with the Manim framework that powers them.**
+**Arabic-language linear algebra lectures, built with Manim and Manim Slides.**
 
-GS203 covers matrices, row reduction, linear systems, inverses, and determinants.
-Each lecture is an authored Python scene. The bundled framework gives those scenes
-a common way to format equations, animate matrix operations, and pause at meaningful
-points in a live class. The slides are primarily in Arabic, with bilingual headings
-and standard mathematical notation.
+GS203 brings together 13 animated lectures that progress from matrix notation
+and operations to row reduction, linear systems, inverses, and determinants.
+The lessons connect symbolic calculations with visual explanations: rows become
+columns, elimination steps change one part of a matrix at a time, and intersecting
+planes give a geometric picture of a solution set.
+
+The repository includes the lecture sources and the shared Python framework that
+powers them. Each lecture defines its own examples and teaching sequence. The
+framework handles typesetting, animation, and the points where an instructor
+can advance an interactive slide deck.
 
 [Course map](#course-map) · [How the project works](#how-the-project-works) · [Quickstart](#quickstart) · [Verification](#verification)
 
-## Lecture excerpts
+## Animated lecture gallery
 
-| Lecture 2-2 · Matrix reduction | Lecture 5-2 · Inverse by determinants |
+| Geometry of a unique solution · 3-2 | Geometry of infinitely many solutions · 3-2 |
 | --- | --- |
-| ![Pivot, pivot row and pivot column highlighted on an example matrix](docs/previews/02-02-pivot.png) | ![A two-by-two inverse derived using the adjugate and determinant](docs/previews/05-02-inverse.png) |
-| [Watch the excerpt](docs/previews/02-02-pivot.mp4) · [Read the scene](course/lecture_2_2.py) | [Watch the excerpt](docs/previews/05-02-inverse.mp4) · [Read the scene](course/lecture_5_2.py) |
+| ![Two lines intersect at a point and three planes reveal a common point](docs/previews/03-02-plane-intersection.gif) | ![Planes meet along a line before moving into a coincident configuration](docs/previews/03-02-common-line.gif) |
+| [Source](course/lecture_3_2.py) · `unique` | [Source](course/lecture_3_2.py) · `infinite` |
 
-Both previews come from sections of the course. They can be viewed without setting up Manim.
+| Matrix transpose · 1-3 | Gaussian elimination flowchart · 2-2 |
+| --- | --- |
+| ![Rows move into their matching columns as a matrix is transposed](docs/previews/01-03-transpose.gif) | ![A flowchart highlights the active step beside the matrix being reduced](docs/previews/02-02-gauss-flowchart.gif) |
+| [Source](course/lecture_1_3.py) · `transpose_definition` | [Source](course/lecture_2_2.py) · `gauss_algorithm` |
+
+| Inverse by row reduction · 4-1 | Cofactor expansion · 5-1 |
+| --- | --- |
+| ![An augmented matrix illustrates how row operations extract the inverse](docs/previews/04-01-augmented-inverse.gif) | ![Row and column highlights isolate a minor and its cofactor sign](docs/previews/05-01-cofactor.gif) |
+| [Source](course/lecture_4_1.py) · `augmented_method` | [Source](course/lecture_5_1.py) · `cofactor_diagram` |
+
+| Cramer's rule · 5-2 | Inverse of a 2 × 2 matrix · 5-2 |
+| --- | --- |
+| ![A coefficient column is replaced by the right-hand side in Cramer's rule](docs/previews/05-02-cramer.gif) | ![Diagonal entries swap and off-diagonal signs change in the two-by-two inverse formula](docs/previews/05-02-inverse.gif) |
+| [Source](course/lecture_5_2.py) · `cramer_diagram` | [Source](course/lecture_5_2.py) · [MP4](docs/previews/05-02-inverse.mp4) |
+
+Each loop is a short excerpt from the linked lecture. The [pivot-row and
+pivot-column video](docs/previews/02-02-pivot.mp4) is also available.
 
 ## Course map
 
@@ -53,8 +74,7 @@ data and specifies row swaps, scalings, and additions. The reduction module
 replays those operations with Python's `Fraction`, so intermediate entries stay
 exact. The shared components then animate the relevant cells and operation
 labels. The lecture controls how steps are grouped and when the instructor
-advances. The pivot excerpt above shows the visual conventions used to introduce
-that workflow.
+advances. The Gaussian elimination excerpt shows the flowchart and matrix working in sync.
 
 ## Quickstart
 
@@ -90,13 +110,11 @@ Output goes to `build/<lecture>/<section-or-full>/<mode>/<profile>/`. The
 
 GitHub Actions compiles the Python sources and imports every registered scene
 class. Run `python tools/check_course.py` to repeat the import check locally.
-The two published excerpts were rendered and inspected separately. The import
-check covers scene discovery and dependencies. Visual verification covers the
-published excerpts.
+The import check covers scene discovery and dependencies. The gallery excerpts
+were rendered and visually checked separately.
 
 ## Fonts and media
 
-The public build defaults to DejaVu Sans. The previews were rendered with the
-original lecture typography. To use the original Thmanyah fonts in your own
+The public build defaults to DejaVu Sans. Some previews use the original lecture typography. To use the original Thmanyah fonts in your own
 build, [supply the font files locally](docs/build.md#fonts). The first lecture
 uses a bundled generated image for its pixel-matrix demonstration.

@@ -27,7 +27,7 @@ option. Keep the deck together with its generated clips.
 
 Run `python tools/check_course.py` to import all registered scenes without rendering.
 
-The two repository previews were decoded and inspected independently of the
+The repository previews were decoded and inspected independently of the
 full course. The local math-bearing render used Tectonic and Poppler for
 LaTeX-to-SVG; native compiler parity and complete course video exports are
 outside this verification.
