@@ -30,7 +30,9 @@ Run `python tools/check_course.py` to import all registered scenes without rende
 The two repository previews were decoded and inspected independently of the
 full course. The local math-bearing render used Tectonic and Poppler for
 LaTeX-to-SVG; native compiler parity and complete course video exports are
-outside this verification. 
+outside this verification.
+
+## Fonts
 
 To opt into the original typography, obtain the files from the publisher and
 place the regular and bold display font files in `course/assets/` as
