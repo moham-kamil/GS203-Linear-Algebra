@@ -1,0 +1,10 @@
+manim==0.19.0
+manim-slides[pyside6]==5.7.0
+Pillow>=9.1
+
+# Validated with Manim 0.19 and Manim Slides 5.7.
+av==13.1.0
+sympy>=1.12
+lxml>=5.0
+
+fonttools>=4.0

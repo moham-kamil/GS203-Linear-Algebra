@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+media/
+slides/
+slides_review/
+
+# Optional locally supplied assets
+*.otf
+*.ttf
+course/assets/starry_night.jpg
