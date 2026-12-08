@@ -19,22 +19,22 @@ can advance an interactive slide deck.
 
 | Geometry of a unique solution · 3-2 | Geometry of infinitely many solutions · 3-2 |
 | --- | --- |
-| ![Two lines intersect at a point and three planes reveal a common point](docs/previews/03-02-plane-intersection.gif) | ![Planes meet along a line before moving into a coincident configuration](docs/previews/03-02-common-line.gif) |
+| ![Two lines intersect at a point and three planes reveal a common point](docs/previews/03-02-plane-intersection-thmanyah.gif) | ![Planes meet along a line before moving into a coincident configuration](docs/previews/03-02-common-line-thmanyah.gif) |
 | [Source](course/lecture_3_2.py) · `unique` | [Source](course/lecture_3_2.py) · `infinite` |
 
 | Matrix transpose · 1-3 | Gaussian elimination flowchart · 2-2 |
 | --- | --- |
-| ![Rows move into their matching columns as a matrix is transposed](docs/previews/01-03-transpose.gif) | ![A flowchart highlights the active step beside the matrix being reduced](docs/previews/02-02-gauss-flowchart.gif) |
+| ![Rows move into their matching columns as a matrix is transposed](docs/previews/01-03-transpose-thmanyah.gif) | ![A flowchart highlights the active step beside the matrix being reduced](docs/previews/02-02-gauss-flowchart-thmanyah.gif) |
 | [Source](course/lecture_1_3.py) · `transpose_definition` | [Source](course/lecture_2_2.py) · `gauss_algorithm` |
 
 | Inverse by row reduction · 4-1 | Cofactor expansion · 5-1 |
 | --- | --- |
-| ![An augmented matrix illustrates how row operations extract the inverse](docs/previews/04-01-augmented-inverse.gif) | ![Row and column highlights isolate a minor and its cofactor sign](docs/previews/05-01-cofactor.gif) |
+| ![An augmented matrix illustrates how row operations extract the inverse](docs/previews/04-01-augmented-inverse-thmanyah.gif) | ![Row and column highlights isolate a minor and its cofactor sign](docs/previews/05-01-cofactor-thmanyah.gif) |
 | [Source](course/lecture_4_1.py) · `augmented_method` | [Source](course/lecture_5_1.py) · `cofactor_diagram` |
 
 | Cramer's rule · 5-2 | Inverse of a 2 × 2 matrix · 5-2 |
 | --- | --- |
-| ![A coefficient column is replaced by the right-hand side in Cramer's rule](docs/previews/05-02-cramer.gif) | ![Diagonal entries swap and off-diagonal signs change in the two-by-two inverse formula](docs/previews/05-02-inverse.gif) |
+| ![A coefficient column is replaced by the right-hand side in Cramer's rule](docs/previews/05-02-cramer-thmanyah.gif) | ![Diagonal entries swap and off-diagonal signs change in the two-by-two inverse formula](docs/previews/05-02-inverse-thmanyah.gif) |
 | [Source](course/lecture_5_2.py) · `cramer_diagram` | [Source](course/lecture_5_2.py) · [MP4](docs/previews/05-02-inverse.mp4) |
 
 Each loop is a short excerpt from the linked lecture. The [pivot-row and
